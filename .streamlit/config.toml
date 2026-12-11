@@ -1,0 +1,9 @@
+# Tema dipaksa terang agar tampilan sama di semua perangkat (tidak ikut mode gelap)
+# dan warna widget (toggle, tombol, fokus) mengikuti warna merek Si Uyuh.
+[theme]
+base = "light"
+primaryColor = "#7A64D6"
+backgroundColor = "#FBF7F2"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#3B3A4A"
+font = "sans serif"

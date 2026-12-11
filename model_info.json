@@ -1,0 +1,34 @@
+{
+  "model": "GB_bertingkat",
+  "mode": "relatif",
+  "fitur": [
+    "r_bpm_mean",
+    "r_bpm_med",
+    "r_bpm_std",
+    "r_bpm_slope",
+    "r_gsr_mean",
+    "r_gsr_med",
+    "r_gsr_std",
+    "r_gsr_slope"
+  ],
+  "win_detik": 20.0,
+  "kalibrasi_detik": 60.0,
+  "baseline_subjek": {
+    "P1": {
+      "bpm": 91.0,
+      "gsr": 27.4
+    },
+    "P2": {
+      "bpm": 94.0,
+      "gsr": 38.6
+    },
+    "P3": {
+      "bpm": 82.0,
+      "gsr": 28.15
+    },
+    "P4": {
+      "bpm": 100.0,
+      "gsr": 28.35
+    }
+  }
+}
